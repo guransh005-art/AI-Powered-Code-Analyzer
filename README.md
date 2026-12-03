@@ -1,8 +1,8 @@
-# Snippet Review
+# AI-Powered Code Analyzer
 
 [Open the hands-on lab manual](./lab_doc.md)
 
-**DataCouch Technical Intern Assessment · Building Reliable AI Workflows with Node.js**
+Building Reliable AI Workflows with Node.js
 
 Submit JavaScript as text. Express returns a receipt as soon as Inngest accepts the job; poll the receipt's URL for the security report. The app never runs the snippet.
 
